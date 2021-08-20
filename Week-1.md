@@ -1,0 +1,1 @@
+Notes from your standups from week 1 go here.
