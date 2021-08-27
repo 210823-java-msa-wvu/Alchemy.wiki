@@ -91,3 +91,43 @@ Today: learning more coding
 Roadblocks: None
 
 ## Friday Standup
+
+Sherron
+Yesterday: Reviewed code, studied and read ahead
+Today: learning the curricula
+Roadblocks: None
+
+Faisel
+Yesterday: Followed along with DBeaver, studied, looked into JavaScript
+Today: Studying and taking quiz over JS
+Roadblocks: JavaScript
+
+Chanzik
+Yesterday: Went over SQL
+Today: Finish HTML, putting everything together
+Roadblock: Having trouble setting up packages in IntelliJ
+
+Von
+Yesterday: Going courses and making note cards
+Today: Studying and preparing for mock QC
+Roadblocks: None
+
+Hallie
+Yesterday: Made note cards
+Today: Studying and practicing 
+Roadblocks: None
+
+Elizabeth
+Yesterday: Went through the notes again
+Today: Studying
+Roadblocks: Can't log in into Revature Connect for some reason
+
+Colby
+Yesterday: Work on SQL
+Today: put notes in a read me file
+Roadblocks: None
+
+Jonathan
+Yesterday: Went over PostgreSQL
+Today: Study for mock QC
+Roadblocks: Still haven't received access to Revature Connect
