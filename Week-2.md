@@ -18,7 +18,7 @@ Elizabeth: Last week/over the weekend: Get ready for mock QC. Today: more learni
 ***
 
 
-Tuesday Standup - 
+Tuesday Standup 
 
 Jonathan: Yesterday: Hackerrank for SQL, Went over notes to prep for today. Today: Lecture, mock qc, quiz. found out why you couldn't edit wiki page. No roadblocks
 
@@ -43,18 +43,60 @@ Elizabeth: Yesterday: SQL Hackerrank, review notes. Today: Quiz, lecture. mock q
 
 Wednesday Standup
 
-Hallie - 
+Hallie - Recap: Started working on Java assignment Today: working on assignment and project 0 Roadblocks: test file threw error while implementing
 
-Jonathan - 
+Jonathan - Recap: Went over notes, started on assignment Today: work on assignment, look at project 0 Roadblocks: None
 
-Faisel - 
+Faisel - Recap: go over some notes from one on one, work on assignment Today: continue working on assignment and start project 0 Roadblocks: trouble with repo
 
-Colby - 
+Colby - Recap: Looked over notes, assignment, sudo code assignment Today: look at project 0 Roadblocks: intelliJ not working properly.
 
-Sherron - 
+Sherron - Recap: starting looking into the assignment, going over notes. Today: working on assignment and project 0  Roadblocks: None
 
-Nicholas - 
+Von - Recap: continue to take note over course work, set up repo assignment Today: work on assignment and project 0 Roadblocks: None
 
-Chanzik - 
+Chanzik - Recap: looked over assignment, did research for assignment Today: excited for project 0 Roadblocks: None
 
-Elizabeth - 
+Elizabeth - Recap: went over notes Today: looking forward to project 0 Roadblocks: None
+
+
+***
+
+Thursday Standup
+
+Hallie - Recap: Today: Roadblocks:
+
+Jonathan - Recap: Today: Roadblocks:
+
+Faisel - Recap: Today: Roadblocks:
+
+Colby - Recap: Today: Roadblocks:
+
+Sherron - Recap: Today: Roadblocks:
+
+Von - Recap: Today: Roadblocks:
+
+Chanzik - Recap: Today: Roadblocks:
+
+Elizabeth - Recap: Today: Roadblocks:
+
+
+***
+
+Friday Standup
+
+Hallie - Recap: Today: Roadblocks:
+
+Jonathan - Recap: Today: Roadblocks:
+
+Faisel - Recap: Today: Roadblocks:
+
+Colby - Recap: Today: Roadblocks:
+
+Sherron - Recap: Today: Roadblocks:
+
+Von - Recap: Today: Roadblocks:
+
+Chanzik - Recap: Today: Roadblocks:
+
+Elizabeth - Recap: Today: Roadblocks:
