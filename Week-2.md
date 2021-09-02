@@ -64,21 +64,21 @@ Elizabeth - Recap: went over notes Today: looking forward to project 0 Roadblock
 
 Thursday Standup
 
-Hallie - Recap: Today: Roadblocks:
+Hallie - Recap: Figured out problem when over notes, finialized idea for project 0 Today: finish assignment,  Roadblocks: No
 
-Jonathan - Recap: Today: Roadblocks:
+Jonathan - Recap: Figuring out what to do for project 0, Today: work on assignment and project 0 Roadblocks: No
 
-Faisel - Recap: Today: Roadblocks:
+Faisel - Recap: Solved issue with repo, go over assignment then start project 0 Today: Project 0/assignments Roadblocks: No
 
-Colby - Recap: Today: Roadblocks:
+Colby - Recap: started on the assignment(sudo coding) Today: looking at project 0 Roadblocks: syntax issues coming from JS to Java.
 
-Sherron - Recap: Today: Roadblocks:
+Sherron - Recap: finalized idea for project 0 Today: working on assignment and project 0 Roadblocks: No
 
-Von - Recap: Today: Roadblocks:
+Von - Recap: Taking notes Today: get started on assignment and project 0 Roadblocks: No
 
-Chanzik - Recap: Today: Roadblocks:
+Chanzik - Recap: ideas for project 0 Today: Course material Roadblocks: No
 
-Elizabeth - Recap: Today: Roadblocks:
+Elizabeth - Recap: Went over notes and project 0, going to banking app Today: Course material Roadblocks: No
 
 
 ***
