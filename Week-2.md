@@ -85,18 +85,18 @@ Elizabeth - Recap: Went over notes and project 0, going to banking app Today: Co
 
 Friday Standup
 
-Hallie - Recap: Today: Roadblocks:
+Hallie - Recap: Worked on Java assignment Today: Finish Java assignment, start on project 0 Roadblocks: No
 
-Jonathan - Recap: Today: Roadblocks:
+Jonathan - Recap: Finalized idea  Today: finish java assignment, start on project 0 Roadblocks: No
 
-Faisel - Recap: Today: Roadblocks:
+Faisel - Recap: Review past subjects.  Today: working on curriculum Roadblocks: No
 
-Colby - Recap: Today: Roadblocks:
+Colby - Recap: Working through the assignments Today: additional learning for Java Roadblocks: No
 
-Sherron - Recap: Today: Roadblocks:
+Sherron - Recap: Studied and worked on assignment Today: work on Java assignment, start project 0 Roadblocks: No
 
-Von - Recap: Today: Roadblocks:
+Von - Recap: Starting working on assignment, get started on project 0 over the extended weekend Today: finish up assignment due Tuesday Roadblocks: No
 
-Chanzik - Recap: Today: Roadblocks:
+Chanzik - Recap: Work through Java assignment, started project 0 Today: Go with plan for today Roadblocks: No
 
-Elizabeth - Recap: Today: Roadblocks:
+Elizabeth - Recap:  Today: Working on Java assignment, getting started on project 0 Roadblocks: No
