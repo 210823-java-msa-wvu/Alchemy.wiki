@@ -1,4 +1,4 @@
-Monday
+## Monday
 
 Hallie - Recap: finished java assignment, started p0 with tables and java implement. Today: more work on p0 and showing progress on github. No roadblocks
 
@@ -15,3 +15,7 @@ Von - Recap: did more java assignment, outlined p0. Today: get p0 ready for tomo
 Chanzik - Recap: did more for java assignment, lots of work on p0. today: follow curriculum and keep going with p0. roadblock with pom file in p0
 
 Elizabeth - 
+## Tuesday
+## Wednesday
+## Thursday
+## Friday
