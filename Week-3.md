@@ -15,7 +15,25 @@ Von - Recap: did more java assignment, outlined p0. Today: get p0 ready for tomo
 Chanzik - Recap: did more for java assignment, lots of work on p0. today: follow curriculum and keep going with p0. roadblock with pom file in p0
 
 Elizabeth - 
+
 ## Tuesday
+
+Hallie - Recap: finalized database, implemented login function and models. Today: do new assignment, keep working on project 0. No roadblocks
+
+Jonathan - Recap: created models for project, made database, basically all initial steps. Today: flush out models, establish connection to database, and new assignment given today. No roadblocks
+
+Faisel - Recap: 
+
+Colby - Recap: worked on more models and made a calculator to implement into his project. Today: keep working on project, hope to finish database features, models, and functionality. Work on assignment given today. No roadblocks.
+
+Sherron - Recap: 
+
+Von - Recap: prepared project for today. created database and models in Java. Today: more project 0 and doing the new assignment. No roadblocks
+
+Chanzik - Recap: more work on project 0. Recreated project to try to solve roadblock, but still looking at it. Today: more project 0, curriculum work, and do new assignment. Roadblock same as yesterday.
+
+Elizabeth - Recap:
+
 ## Wednesday
 ## Thursday
 ## Friday
