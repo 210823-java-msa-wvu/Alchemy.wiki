@@ -35,5 +35,22 @@ Chanzik - Recap: more work on project 0. Recreated project to try to solve roadb
 Elizabeth - Recap:
 
 ## Wednesday
+
+Hallie - Recap: added more interfaces into p0. Today: wants to keep working on p0 to get as far as possible. No roadblocks.
+
+Jonathan - Recap: got models and repos mostly done, edited database. Today: finish models and repos, get most of p0 working properly. No roadblocks.
+
+Faisel - Recap: got more ideas from Dan for p0 during 1-on-1s. Today: look at those ideas, keep studying. No roadblocks.
+
+Colby - Recap: worked on editing p0 after Dan's advice. Today: working on login for p0. No roadblocks.
+
+Sherron - Recap: 
+
+Von - Recap: Finished with everything we were supposed to do yesterday. Today: do curriculum and figure out what I can do to continue with the project. No roadblocks.
+
+Chanzik - Recap: got over his roadblock in the pom file. Today: keep working on p0. No roadblocks.
+
+Elizabeth - Recap: p0 for 1-on-1s yesterday. Today: working with the AWS Roadblocks: getting AWS set up and connected.
+
 ## Thursday
 ## Friday
