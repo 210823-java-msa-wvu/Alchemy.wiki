@@ -26,8 +26,6 @@ Faisel - Recap:
 
 Colby - Recap: worked on more models and made a calculator to implement into his project. Today: keep working on project, hope to finish database features, models, and functionality. Work on assignment given today. No roadblocks.
 
-Sherron - Recap: 
-
 Von - Recap: prepared project for today. created database and models in Java. Today: more project 0 and doing the new assignment. No roadblocks
 
 Chanzik - Recap: more work on project 0. Recreated project to try to solve roadblock, but still looking at it. Today: more project 0, curriculum work, and do new assignment. Roadblock same as yesterday.
@@ -43,8 +41,6 @@ Jonathan - Recap: got models and repos mostly done, edited database. Today: fini
 Faisel - Recap: got more ideas from Dan for p0 during 1-on-1s. Today: look at those ideas, keep studying. No roadblocks.
 
 Colby - Recap: worked on editing p0 after Dan's advice. Today: working on login for p0. No roadblocks.
-
-Sherron - Recap: 
 
 Von - Recap: Finished with everything we were supposed to do yesterday. Today: do curriculum and figure out what I can do to continue with the project. No roadblocks.
 
