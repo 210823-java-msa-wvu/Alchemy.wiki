@@ -1,4 +1,4 @@
-## Monday
+## Tuesday
 
 Hallie - Recap: finished java assignment, started p0 with tables and java implement. Today: more work on p0 and showing progress on github. No roadblocks
 
@@ -16,7 +16,7 @@ Chanzik - Recap: did more for java assignment, lots of work on p0. today: follow
 
 Elizabeth - 
 
-## Tuesday
+## Wednesday
 
 Hallie - Recap: finalized database, implemented login function and models. Today: do new assignment, keep working on project 0. No roadblocks
 
@@ -32,7 +32,7 @@ Chanzik - Recap: more work on project 0. Recreated project to try to solve roadb
 
 Elizabeth - Recap:
 
-## Wednesday
+## Thursday
 
 Hallie - Recap: added more interfaces into p0. Today: wants to keep working on p0 to get as far as possible. No roadblocks.
 
@@ -48,5 +48,16 @@ Chanzik - Recap: got over his roadblock in the pom file. Today: keep working on 
 
 Elizabeth - Recap: p0 for 1-on-1s yesterday. Today: working with the AWS Roadblocks: getting AWS set up and connected.
 
-## Thursday
 ## Friday
+
+Hallie - Recap: worked on views in p0, and methods for user interface. Today: continue and finish most for Monday. No roadblocks.
+
+Jonathan - Recap: completed models, and worked on views for p0. Today: finish the work from yesterday and debug to be ready to ask for help if needed on Monday. No roadblocks.
+
+Colby - Recap: kept working on p0. Today: wants to get most of it done by Monday in order to ask for help if there were problems. No roadblocks.
+
+Von - Recap: kept working on p0. Today: get enough done over the weekend to be able to ask questions on Monday to finalize. No roadblocks.
+
+Chanzik - Recap: more work on p0. Today: keep up the pace, wants to be done with p0 by Tuesday. No roadblocks.
+
+Elizabeth - Recap: worked on improving github work, and AWS. Today: wants to work on Java. No roadblocks.
