@@ -11,3 +11,18 @@ Von:   #YESTERDAY: Worked on P0 on weekend   #Today: 1 on 1, P0 modifications   
 Hallie:   #YESTERDAY: Progress on P0  #Today: Finalize P0  #Roadblock: None
 
 Elizabeth:  #YESTERDAY: Study P0 #Today: 1 on 1 #Roadblock: None
+
+
+**Tuesday**
+
+Jonathan:  #YESTERDAY: P0 - last review on P0  #Today: Curriculum  #Roadblock: None 
+
+Colby:  #YESTERDAY: P0 last look #Today: Curriculum and 1 on 1 response  #Roadblock: None
+
+Chanzik:  #YESTERDAY: P0, studying   #Today: P0, curriculum   #Roadblock: P0 linking utilizing primary and foreign key
+
+Von:  #YESTERDAY: P0 and finalization - methods   #Today: Curriculum   #Roadblock: None
+
+Hallie:  #YESTERDAY: P0 clean up  #Today: Curriculum  #Roadblock: None
+
+Elizabeth:  #YESTERDAY: P0  #Today: P0  #Roadblock: None
