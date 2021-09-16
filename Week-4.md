@@ -26,3 +26,20 @@ Von:  #YESTERDAY: P0 and finalization - methods   #Today: Curriculum   #Roadbloc
 Hallie:  #YESTERDAY: P0 clean up  #Today: Curriculum  #Roadblock: None
 
 Elizabeth:  #YESTERDAY: P0  #Today: P0  #Roadblock: None
+
+**Wednesday**
+
+Project 0 Presentation
+
+
+**Thursday**
+
+Jonathan:  #YESTERDAY: P0 Presentation  #Today: Tomcat plugin, study  #Roadblock: None
+
+Colby:  #YESTERDAY: P0 Presentation  #Today:   #Roadblock: None
+
+Chanzik:  #YESTERDAY: P0 Presentation  #Today: Study servlet  #Roadblock: None
+
+Von:  #YESTERDAY: P0 Presentation, Tomcat prep  #Today: Servlet  #Roadblock: None
+
+Hallie:  #YESTERDAY: P0 Presentation  #Today: Servlet life-cycle, Tomcat prep  #Roadblock: None
