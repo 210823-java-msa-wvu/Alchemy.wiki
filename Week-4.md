@@ -43,3 +43,20 @@ Chanzik:  #YESTERDAY: P0 Presentation  #Today: Study servlet  #Roadblock: None
 Von:  #YESTERDAY: P0 Presentation, Tomcat prep  #Today: Servlet  #Roadblock: None
 
 Hallie:  #YESTERDAY: P0 Presentation  #Today: Servlet life-cycle, Tomcat prep  #Roadblock: None
+
+Elizabeth:  #YESTERDAY:   #Today:   #Roadblock:
+
+
+**Friday**
+
+Jonathan:  #YESTERDAY: Studied Tomcat, servlet  #Today: Study  #Roadblock: None
+
+Colby:  #YESTERDAY: P0 rework  #Today: Study  #Roadblock: None
+
+Chanzik:  #YESTERDAY: Studying servlet notes  #Today:   #Roadblock: None
+
+Von:  #YESTERDAY: Studying  #Today: Hoping for servlet  #Roadblock: None
+
+Hallie:  #YESTERDAY: Study  #Today: Study, QC prep, curriculum  #Roadblock: None
+
+Elizabeth:  #YESTERDAY:   #Today:   #Roadblock:
