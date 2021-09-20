@@ -1,4 +1,6 @@
-Monday
+## Monday
+
+
 Chanzik - recap studied and caught up on videos. Going through quiz and learn js. no Road blocks
 
 Von - Studying for quiz and qc. making sure hes taking good notes for tomorrow. no road blocks.
@@ -10,17 +12,17 @@ Jonathan - studying for qc and quiz. Continue looking over servlets. No raods bl
 Colby - studying went over old videos. Servlets. no road blocks. 
 
 
-Tuesday
+## Tuesday
 
 
-Wednesday
+## Wednesday
 
 
 
-Thursday
+## Thursday
 
 
-Friday
+## Friday
 
 
 
