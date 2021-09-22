@@ -28,6 +28,18 @@ Hallie - wrote out p1. working on tables for p1. no road blocks.
 
 ## Wednesday
 
+Colby - reviewed over what i missed on qc. working on p1. no road blocks.
+ 
+Von - brushed up on p1 and planned. Identified how much more studying that needs to be done. Work on p1. no road blocks.
+
+Jonathan - Reviewed topics on qc afterwards. Worked a little bit on p1 planning. Continue working on p1 prep. No road blocks.
+
+Chanzik - Remember the questions we went over. Studied a little bit. Working on p1 and whatever is today. No road blocks.
+
+Hallie - studied topics that didn't understand. Starting project 1. no road blocks.
+
+
+
 
 
 ## Thursday
