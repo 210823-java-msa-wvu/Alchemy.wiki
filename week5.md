@@ -44,6 +44,11 @@ Hallie - studied topics that didn't understand. Starting project 1. no road bloc
 
 ## Thursday
 
+Colby - Worked on db for p1. continue working on p1 and js. no road blocks.
+Jonathan - studying working on project 1 tried getting everything mapped out. more studying and working on it. no roadblocks.
+Chanzik - worked a p1 worked on erd studied. no road blocks. 
+Von - working on getting started with p1 and been looking at better note taking. no road blocks.
+
 
 ## Friday
 
