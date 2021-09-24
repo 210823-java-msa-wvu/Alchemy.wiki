@@ -52,5 +52,13 @@ Von - working on getting started with p1 and been looking at better note taking.
 
 ## Friday
 
+Colby- worked on db, dan says i still need to add more for role permissions. Working on p1 and whatever we have today. no road blocks.
 
+Jonathan - studied, worked on db for p1. Continue working, also working on the server if db is finished. no road blocks.
+
+Von - worked on presentation and p1 work, working on the same studying p1. no rb.
+
+Chanzik - Worked some more on p1, trying to finalize db. presentation and p1. no road blocks.
+
+Hallie - rewatched recording, catching up and studying. no road blocks. 
 
