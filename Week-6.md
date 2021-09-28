@@ -1,7 +1,7 @@
-## Monday:
+## Monday
 Coding Assessment, Quiz, and 1-on-1s
 
-## Tuesday:
+## Tuesday
 
 Chanzik - Studied for QC. Going to focus on specifically JavaScript. Roadblocks: none.
 
@@ -13,8 +13,8 @@ Colby - Worked on Project 1. Going to keep trying to get pages for login registr
 
 Jon - Finished up DB, started working on server. Going to keep working on it. Roadblocks: none.
 
-## Wednesday:
+## Wednesday
 
-## Thursday:
+## Thursday
 
-## Friday:
+## Friday
