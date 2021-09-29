@@ -15,6 +15,16 @@ Jonathan - Finished up DB, started working on server. Going to keep working on i
 
 ## Wednesday
 
+Nicholas - Figured out problems with Hibernate. Going to review today's work and continue Project 1. Roadblocks: none.
+
+Jonathan - Worked on Project 1 and reviewed feedback. Going to continue working on Project 1. Roadblocks: none.
+
+Colby - Worked on trying to get controllers to work. Going to move on to servlets. Roadblocks: none.
+
+Chanzik - Worked on Project 1. Going to follow along with curriculum and continue Project 1. Roadblocks: none.
+
+Hallie - Worked on Project 1. Going to start working with hibernate. Roadblocks: none.
+
 ## Thursday
 
 ## Friday
