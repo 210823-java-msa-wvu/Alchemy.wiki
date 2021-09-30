@@ -27,4 +27,14 @@ Hallie - Worked on Project 1. Going to start working with hibernate. Roadblocks:
 
 ## Thursday
 
+Hallie - Worked on hibernate. Going to continue with Project 1. Roadblocks: none.
+
+Jonathan - Studying and Project work. Working on Project 1 more. Roadblocks: none.
+
+Nicholas - Worked on and going to continue course material and Project 1. Roadblocks: none.
+
+Chanzik - Reviewed Hibernate and Project 1. Work more on Project 1. Roadblocks: none.
+
+Colby - Re-watched videos/recordings. Work on P1 and curriculum. Roadblocks: log4J property issues.
+
 ## Friday
