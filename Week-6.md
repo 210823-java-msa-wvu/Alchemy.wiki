@@ -38,3 +38,13 @@ Chanzik - Reviewed Hibernate and Project 1. Work more on Project 1. Roadblocks: 
 Colby - Re-watched videos/recordings. Work on P1 and curriculum. Roadblocks: log4J property issues.
 
 ## Friday
+
+Hallie - Worked on Project 1. 1-on-1s and going to continue with Project 1. Roadblocks: none.
+
+Jonathan - Worked on Project 1 - static webpages. Going to re-setup server. Roadblocks: possible database issues
+
+Chanzik - Worked on Project 1. Going to fix-up webpages. Roadblocks: connectivity to database with webpages
+
+Nicholas - Worked on Project 1. Going to continue website design. Roadblocks: none.
+
+Colby - Project 1 and followed curriculum. Working on controllers. Roadblocks: none.
