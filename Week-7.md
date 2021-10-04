@@ -1,4 +1,4 @@
-##Monday
+## Monday
 - Von:
 Yesterday: Worked on JS for Project 1 and studied
 Today: Project work
