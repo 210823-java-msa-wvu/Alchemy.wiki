@@ -19,10 +19,10 @@ Yesterday: Worked on Project 1
 Today: Project 1
 Roadblocks: Sick
 
-##Tuesday
+## Tuesday
 
-##Wednesday
+## Wednesday
 
-##Thursday
+## Thursday
 
-##Friday
+## Friday
