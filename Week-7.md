@@ -30,12 +30,12 @@ Yesterday: Worked on Project 1
 Today: Logic for Project 1
 Roadblocks: None
 
--Chanzik:
+- Chanzik:
 Yesterday: Worked on Project 1
 Today: Hackerrank and learning TypeScript
 Roadblocks: None
 
--Jonathan:
+- Jonathan:
 Yesterday: Worked on Project 1
 Today: Project 1
 Roadblocks: Internet keeps dying
