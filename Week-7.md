@@ -33,7 +33,7 @@ Roadblocks: None
 -Chanzik:
 Yesterday: Worked on Project 1
 Today: Hackerrank and learning TypeScript
-Roadblocks:
+Roadblocks: None
 
 -Jonathan:
 Yesterday: Worked on Project 1
