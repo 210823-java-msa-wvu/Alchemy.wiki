@@ -20,6 +20,25 @@ Today: Project 1
 Roadblocks: Sick
 
 ## Tuesday
+- Colby:
+Yesterday: Worked on Project 1
+Today: Hackerrank and Project 1
+Roadblocks: None
+
+- Von:
+Yesterday: Worked on Project 1
+Today: Logic for Project 1
+Roadblocks: None
+
+-Chanzik:
+Yesterday: Worked on Project 1
+Today: Hackerrank and learning TypeScript
+Roadblocks:
+
+-Jonathan:
+Yesterday: Worked on Project 1
+Today: Project 1
+Roadblocks: Internet keeps dying
 
 ## Wednesday
 
