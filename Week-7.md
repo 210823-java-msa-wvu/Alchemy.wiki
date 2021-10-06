@@ -41,6 +41,25 @@ Today: Project 1
 Roadblocks: Internet keeps dying
 
 ## Wednesday
+- Colby:
+Yesterday: Worked on Project 1. Trying to get Hibernate working
+Today: Work on Project 1.
+Roadblocks: None
+
+- Von:
+Yesterday: Worked on Project 1. Reviewed Angular.
+Today: Work on Project 1
+Roadblocks: None
+
+- Chanzik:
+Yesterday: Worked on Project 1. Learning TypeScript
+Today: Review TS. Work on Project 1
+Roadblocks: None
+
+- Jonathan:
+Yesterday: Worked on Project 1. Reviewed Angular
+Today: Work on Project 1.
+Roadblocks: None
 
 ## Thursday
 
