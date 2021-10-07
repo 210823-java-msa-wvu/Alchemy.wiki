@@ -62,5 +62,24 @@ Today: Work on Project 1.
 Roadblocks: None
 
 ## Thursday
+- Chanzik:
+Yesterday: Worked on Project 1
+Today: Work on Angular.
+Roadblocks: None
+
+- Von:
+Yesterday: Worked on Project 1
+Today: Work on Project 1
+Roadblocks: None
+
+- Colby:
+Yesterday: Worked on Project 1
+Today: fix database population issue
+Roadblocks: Having trouble populating database
+
+- Jonathan:
+Yesterday: Worked on Project 1
+Today: Work on project 1
+Roadblocks: None
 
 ## Friday
