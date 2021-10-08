@@ -83,3 +83,22 @@ Today: Work on project 1
 Roadblocks: None
 
 ## Friday
+- Chanzik:
+Yesterday: Worked on Project 1. Looked over Angular
+Today: Whatever is on the curriculum
+Roadblocks: Cookies
+
+- Von:
+Yesterday: Worked on Project 1. Looked over Portfolio
+Today: Finish Project 1. Go over Angular
+Roadblock: None
+
+- Jonathan:
+Yesterday: Worked Project 1.
+Today: Finish Project 1
+Roadblocks: None
+
+- Colby:
+Yesterday: Worked on Project 1. Looked over Angular
+Today: Finish Project 1
+Roadblocks: Hibernate
